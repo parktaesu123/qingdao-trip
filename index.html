@@ -147,8 +147,8 @@ const C={
 grad:["McElspeth (Pixabay)","Pixabay License","Graduation-cap-g6c3c0e4d0 1920.jpg"],
 icn:["Bonnielou2013","CC BY-SA 4.0","Few people in arrival hall at Incheon International Airport Terminal 1 during the coronavirus outbreak 20200306 114257.jpg"],
 icn2:["Arne Müseler","CC BY-SA 3.0 DE","Incheon International Airport Terminal 1 Departure.jpg"],
-sdair:["Aeroprints.com","CC BY-SA 3.0","B-5065 Boeing 737 Shandong Airlines (7184406529).jpg"],
-sdair2:["Md Shaifuzzaman Ayon","CC BY-SA 4.0","B-5118 - Shandong Airlines - Boeing 737-800 - VGHS.jpg"],
+qw1:["Prcshaw","CC BY-SA 4.0","Qingdao Airlines Airbus 320neo B-304R at Haikou Meilan Airport -HAK.jpg"],
+qw2:["Windmemories","CC BY-SA 4.0","20231223 Airbus A320-271N of Qingdao Airlines (B-302N) at CGO 02.jpg"],
 qdair1:["Timothytyy","CC BY-SA 4.0","View of Qingdao Jiaodong International Airport from the arrival corridor.jpg"],
 qdarr:["瑞丽江的河水","CC BY-SA 4.0","青岛胶东国际机场 - 深圳航空客机 - 2023-08-24.jpg"],
 conv:["Windmemories","CC BY-SA 4.0","20240622 Today convenience store on Zhongshan Ave.jpg"],
@@ -197,11 +197,11 @@ const DAYS=[
 {n:4,date:"1월 11일 (월)",sub:"쇼핑 및 귀국"}];
 // one slide per place, in itinerary order; img = [key, note, object-position]
 const S=[
-{d:1,t:"16:30",ttl:"졸업식",zh:"毕业",img:[["grad"]],tag:"졸업",desc:"학교 졸업식이 끝나면 바로 여행 시작.",steps:[["16:30","졸업식 종료 (~17:00)"],["","택시로 대전도룡 버스정류장 이동"]]},
-{d:1,t:"17:21",ttl:"대전 → 인천공항",zh:"仁川",img:[["icn"],["icn2","인천공항 제1터미널 출국장"]],tag:"이동",desc:"대전도룡에서 공항버스로 약 3시간. 내리면 바로 체크인.",steps:[["17:21","대전도룡 정류장 버스 탑승"],["20:23","인천공항 제1터미널 도착"],["","체크인 · 위탁수하물 · 출국심사"]]},
-{d:1,t:"22:10",ttl:"산동항공 SC4620",zh:"山航",img:[["sdair2"],["sdair","밤의 산동항공 B737"]],tag:"비행",desc:"인천에서 칭다오까지 약 1시간 35분. 중국은 한국보다 1시간 느려요.",steps:[["22:10","인천 출발 (한국 시각)"],["22:45","칭다오 도착 (현지 시각)"]]},
-{d:1,t:"22:45",ttl:"칭다오 자오둥 국제공항",zh:"胶东",img:[["qdair1"],["qdarr"]],tag:"도착",desc:"입국심사를 마치고 디디(DiDi)를 불러 숙소로.",steps:[["","입국심사"],["","디디 탑승, 숙소로 이동"]]},
-{d:1,t:"01:00",ttl:"숙소 체크인 & 야식 파티",zh:"夜宵",img:[["conv","사진: 칭다오 중산로의 편의점"]],tag:"숙소",desc:"편의점에서 장 보고 졸업 기념 첫 야식 파티.",steps:[["01:00","숙소 도착 · 체크인"],["","편의점 장보기"],["","졸업 기념 야식 파티 후 취침"]]},
+{d:1,t:"16:30",ttl:"졸업식",zh:"毕业",img:[["grad"]],tag:"졸업",desc:"학교 졸업식이 끝나면 바로 여행 시작.",steps:[["16:30","졸업식 종료 (~17:00)"],["","친구들과 사진 촬영 · 짐 정리"]]},
+{d:1,t:"18:21",ttl:"대전 → 인천공항",zh:"仁川",img:[["icn"],["icn2","인천공항 제1터미널 출국장"]],tag:"이동",desc:"대전도룡에서 공항버스로 약 3시간. 내리면 바로 체크인.",steps:[["18:00","대전도룡 공항버스 정류장 도착"],["18:21","인천공항행 버스 탑승"],["21:23","인천공항 제1터미널 도착 예상"],["","체크인 · 위탁수하물 · 출국심사"]]},
+{d:1,t:"23:20",ttl:"칭다오항공 QW902",zh:"青航",img:[["qw1","칭다오항공 A320neo"],["qw2","칭다오항공 A320neo"]],tag:"비행",desc:"인천에서 칭다오까지 약 1시간 30분. 중국은 한국보다 1시간 느려요.",steps:[["23:20","인천 출발 (한국 시각)"],["23:50","칭다오 도착 (현지 시각)"]]},
+{d:1,t:"23:50",ttl:"칭다오 자오둥 국제공항",zh:"胶东",img:[["qdair1"],["qdarr"]],tag:"도착",desc:"입국심사와 짐 찾기를 마치고 디디(DiDi)를 불러 숙소로.",steps:[["","입국심사"],["","수하물 수령"],["","디디 탑승, 숙소로 이동"]]},
+{d:1,t:"02:00",ttl:"숙소 체크인 & 야식",zh:"夜宵",img:[["conv","사진: 칭다오 중산로의 편의점"]],tag:"숙소",desc:"늦게 도착하니 간단히 야식만 먹고 바로 취침.",steps:[["02:00","전후 숙소 도착 · 체크인"],["","간단한 야식"],["","취침"]]},
 {d:2,t:"10:30",ttl:"잔교",zh:"栈桥",img:[["zhanqiao","",'50% 60%'],["huilan","밤의 회란각"],["zq01"]],tag:"관광",desc:"바다로 440m 뻗은 칭다오의 상징. 끝의 회란각은 칭다오 맥주 라벨 속 그 정자.",steps:[["09:30","기상 · 외출 준비"],["10:30","숙소에서 잔교로 출발"]]},
 {d:2,t:"",ttl:"중산로",zh:"中山路",img:[["zhongshan"],["zs01"]],tag:"도보 관광",desc:"독일 조차지 시절의 유럽풍 건물이 늘어선 칭다오 옛 번화가. 잔교에서 걸어서 바로.",steps:[]},
 {d:2,t:"",ttl:"미카엘 성당",zh:"天主堂",img:[["michael","","50% 30%"],["michael2","","50% 30%"],["michaeln","밤의 성당","50% 30%"]],tag:"도보 관광",desc:"1934년 완공된 고딕 성당. 붉은 쌍둥이 첨탑 앞이 단체사진 명당.",steps:[]},
